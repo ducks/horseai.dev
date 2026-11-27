@@ -23,8 +23,10 @@ GitHub Pages deploys `dist/` through `.github/workflows/pages.yml` on pushes to
 is needed. All asset paths are relative, supporting both the repository URL and
 a future custom domain.
 
-No custom domain has been registered or connected. Once owned, configure it in
-GitHub Settings → Pages, then set the registrar DNS records and enable HTTPS.
+Custom domain: `horseai.dev`. The deployed `dist/CNAME` records the domain;
+GitHub Pages settings also specify it because Actions deployments do not infer
+the custom domain from this file. Name.com DNS points the apex at GitHub Pages
+and `www` at `ducks.github.io`.
 
 Verify JavaScript with `node --check dist/app.js`. Desktop/mobile browser checks
 cover font/image loading, horizontal overflow, the scripted demo, voting and the
