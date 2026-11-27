@@ -1,0 +1,4 @@
+# dist contains the hand-authored site, not disposable build output.
+!dist/
+!dist/**
+.DS_Store
