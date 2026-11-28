@@ -31,3 +31,6 @@ and `www` at `ducks.github.io`.
 Verify JavaScript with `node --check dist/app.js`. Desktop/mobile browser checks
 cover font/image loading, horizontal overflow, the scripted demo, voting and the
 research dialog.
+
+The header theme toggle follows the system light/dark preference until changed.
+A manual choice is saved locally in the browser; no account or server is involved.
