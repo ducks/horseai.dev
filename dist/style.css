@@ -15,7 +15,7 @@ form button{color:var(--terminal)}
 .theme-toggle{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--ink);font:28px/1 Georgia,serif}
 .theme-toggle[hidden]{display:none}
 .theme-toggle:hover{border-color:var(--ink);background:var(--line)}
-:root[data-theme=dark] figure img{filter:invert(1);mix-blend-mode:screen}
+:root[data-theme=dark] figure img{filter:grayscale(1) sepia(1) saturate(1.2) brightness(.72);mix-blend-mode:normal}
 :root[data-theme=dark] .sun{background:#7d5228;opacity:.45}
 @media(max-width:700px){nav{gap:12px}}
 @media(max-width:360px){header{gap:10px}.brand{font-size:22px}nav{gap:8px}.outline{padding:10px}}
